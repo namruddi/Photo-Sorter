@@ -1,0 +1,6 @@
+{
+  "name": "Photo Sorter",
+  "description": "An elegant and lightning-fast media sorting application with gesture zoom, multi-star ratings, hotkeys, and automated GIF/video filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
